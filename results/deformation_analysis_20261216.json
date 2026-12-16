@@ -1,55 +1,55 @@
 {
   "total_points": 150,
-  "high_quality_points": 114,
-  "mean_displacement": -2.4733276760540828,
-  "mean_velocity": -4.9466553521081655,
-  "std_velocity": 6.800572586037876,
-  "max_subsidence": -20.94758855677589,
-  "max_uplift": 9.040472850385346,
+  "high_quality_points": 106,
+  "mean_displacement": -2.3599664150034108,
+  "mean_velocity": -4.7199328300068215,
+  "std_velocity": 7.131792572828891,
+  "max_subsidence": -20.326635126616015,
+  "max_uplift": 13.202367699918955,
   "velocity_percentiles": {
-    "10th": -13.91052902837519,
-    "25th": -9.627737434874131,
-    "50th": -4.997466961867261,
-    "75th": 0.20325678657929136,
-    "90th": 3.4369365593452867
+    "10th": -13.012861659112897,
+    "25th": -9.838459032624689,
+    "50th": -4.64851536484515,
+    "75th": 0.3322134144907058,
+    "90th": 5.0839647798028365
   },
   "risk_assessment": "HIGH - Critical deformation detected",
   "critical_points": 1,
-  "warning_points": 23,
+  "warning_points": 26,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -12.55,
+      "mean_velocity": -13.05,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -9.171709084381119,
-      "tectonic": 0.20796283337292892,
-      "volcanic": 2.5907984005803097
+      "subsidence": -9.742175928740577,
+      "tectonic": 0.3884199634069838,
+      "volcanic": 2.8327574214436244
     },
     "count": {
-      "subsidence": 69,
-      "tectonic": 20,
-      "volcanic": 25
+      "subsidence": 59,
+      "tectonic": 24,
+      "volcanic": 23
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.49548168997705,
-      -95.00969632653066
+      -122.48936310233559,
+      -95.04291627966337
     ],
     "lat_range": [
-      29.50397081928085,
-      45.96514118388647
+      29.50965289398335,
+      45.97979662602757
     ],
     "centroid": [
-      -115.08531749009282,
-      36.6515603882613
+      -115.31132879923246,
+      36.72971151818401
     ]
   },
-  "summary": "Risk: HIGH, Mean velocity: -4.9 mm/year, 1 critical points",
-  "analysis_date": "2026-12-16 09:59:22",
+  "summary": "Risk: HIGH, Mean velocity: -4.7 mm/year, 1 critical points",
+  "analysis_date": "2026-12-16 13:04:42",
   "observation_period_days": 180
 }

@@ -1,0 +1,55 @@
+{
+  "total_points": 150,
+  "high_quality_points": 109,
+  "mean_displacement": -3.0684947764038486,
+  "mean_velocity": -6.136989552807697,
+  "std_velocity": 7.594033933046486,
+  "max_subsidence": -24.309918615939104,
+  "max_uplift": 8.597478295890957,
+  "velocity_percentiles": {
+    "10th": -16.250814756525436,
+    "25th": -11.645603814025298,
+    "50th": -5.971085954457828,
+    "75th": -0.720886590932591,
+    "90th": 3.964298793532333
+  },
+  "risk_assessment": "HIGH - Critical deformation detected",
+  "critical_points": 5,
+  "warning_points": 27,
+  "active_deformation_zones": [
+    {
+      "name": "Central Valley CA",
+      "mean_velocity": -15.57,
+      "status": "Active"
+    }
+  ],
+  "deformation_by_type": {
+    "mean": {
+      "subsidence": -10.832511870332999,
+      "tectonic": -0.4476434834152505,
+      "volcanic": 2.6600989914797353
+    },
+    "count": {
+      "subsidence": 66,
+      "tectonic": 22,
+      "volcanic": 21
+    }
+  },
+  "spatial_extent": {
+    "lon_range": [
+      -122.49389048972168,
+      -95.0551094922293
+    ],
+    "lat_range": [
+      29.507867244149228,
+      45.98185498332559
+    ],
+    "centroid": [
+      -114.88164173092332,
+      36.417286711763865
+    ]
+  },
+  "summary": "Risk: HIGH, Mean velocity: -6.1 mm/year, 5 critical points",
+  "analysis_date": "2026-12-17 02:07:28",
+  "observation_period_days": 180
+}

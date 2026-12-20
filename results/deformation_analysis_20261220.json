@@ -1,55 +1,55 @@
 {
   "total_points": 150,
-  "high_quality_points": 117,
-  "mean_displacement": -2.7830465496634886,
-  "mean_velocity": -5.566093099326977,
-  "std_velocity": 6.904447874634603,
-  "max_subsidence": -22.54036740608019,
-  "max_uplift": 9.516499025712633,
+  "high_quality_points": 114,
+  "mean_displacement": -2.5518122390857787,
+  "mean_velocity": -5.103624478171557,
+  "std_velocity": 6.596700679095456,
+  "max_subsidence": -20.44141595304287,
+  "max_uplift": 7.606647676786779,
   "velocity_percentiles": {
-    "10th": -15.230287521285307,
-    "25th": -10.486407113957807,
-    "50th": -5.654355140664916,
-    "75th": -0.055960102433711745,
-    "90th": 3.525473186267464
+    "10th": -13.238178097935291,
+    "25th": -9.880998351301894,
+    "50th": -5.339211275557352,
+    "75th": 0.2592439063217056,
+    "90th": 3.653069203315689
   },
   "risk_assessment": "HIGH - Critical deformation detected",
   "critical_points": 1,
-  "warning_points": 31,
+  "warning_points": 26,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -13.33,
+      "mean_velocity": -11.93,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -10.076660566276447,
-      "tectonic": 1.110661953143749,
-      "volcanic": 0.6899761668218646
+      "subsidence": -9.151554489157736,
+      "tectonic": -0.7563536036975893,
+      "volcanic": 2.284081834293204
     },
     "count": {
-      "subsidence": 69,
-      "tectonic": 26,
+      "subsidence": 67,
+      "tectonic": 25,
       "volcanic": 22
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.41095035445882,
-      -95.0312619095798
+      -122.47384323659188,
+      -95.00708454149408
     ],
     "lat_range": [
-      29.502813083002447,
-      45.93169839366486
+      29.504441051557666,
+      45.97717971242711
     ],
     "centroid": [
-      -115.69420762729001,
-      36.571560660623106
+      -116.16226865186377,
+      36.655833570501116
     ]
   },
-  "summary": "Risk: HIGH, Mean velocity: -5.6 mm/year, 1 critical points",
-  "analysis_date": "2026-12-20 07:30:14",
+  "summary": "Risk: HIGH, Mean velocity: -5.1 mm/year, 1 critical points",
+  "analysis_date": "2026-12-20 15:30:33",
   "observation_period_days": 180
 }

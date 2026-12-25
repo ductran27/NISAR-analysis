@@ -1,60 +1,55 @@
 {
   "total_points": 150,
-  "high_quality_points": 98,
-  "mean_displacement": -2.636240932934751,
-  "mean_velocity": -5.272481865869502,
-  "std_velocity": 7.148818498420104,
-  "max_subsidence": -22.79769648552599,
-  "max_uplift": 7.146564603982472,
+  "high_quality_points": 110,
+  "mean_displacement": -2.647822599192109,
+  "mean_velocity": -5.295645198384218,
+  "std_velocity": 6.9674844668970515,
+  "max_subsidence": -20.34075958578294,
+  "max_uplift": 10.314592368037617,
   "velocity_percentiles": {
-    "10th": -14.402289451322451,
-    "25th": -10.889166889292028,
-    "50th": -5.212716572855941,
-    "75th": 0.960257475038282,
-    "90th": 3.906837664378527
+    "10th": -14.993869450768184,
+    "25th": -9.73474655691805,
+    "50th": -5.512553282013327,
+    "75th": -0.4912410653456373,
+    "90th": 3.8810614730531174
   },
   "risk_assessment": "HIGH - Critical deformation detected",
   "critical_points": 1,
-  "warning_points": 32,
+  "warning_points": 26,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -14.68,
-      "status": "Active"
-    },
-    {
-      "name": "Houston TX",
-      "mean_velocity": -10.48,
+      "mean_velocity": -13.5,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -10.224384016718028,
-      "tectonic": 0.8381011194913888,
-      "volcanic": 1.6990192470897174
+      "subsidence": -9.50792238089383,
+      "tectonic": 0.7106533197242361,
+      "volcanic": 2.720671593259449
     },
     "count": {
-      "subsidence": 56,
-      "tectonic": 18,
-      "volcanic": 24
+      "subsidence": 68,
+      "tectonic": 25,
+      "volcanic": 17
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.49921621329106,
-      -95.07218028150382
+      -122.40392953418453,
+      -95.0993179007765
     ],
     "lat_range": [
-      29.501928530832092,
-      45.98910754106696
+      29.51919335049995,
+      45.98044184417349
     ],
     "centroid": [
-      -116.02173082154532,
-      37.166865443313384
+      -115.76098623588281,
+      36.195096976467305
     ]
   },
   "summary": "Risk: HIGH, Mean velocity: -5.3 mm/year, 1 critical points",
-  "analysis_date": "2026-12-25 16:59:20",
+  "analysis_date": "2026-12-25 22:23:34",
   "observation_period_days": 180
 }

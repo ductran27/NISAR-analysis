@@ -1,60 +1,55 @@
 {
   "total_points": 150,
-  "high_quality_points": 104,
-  "mean_displacement": -2.1416611255448674,
-  "mean_velocity": -4.283322251089735,
-  "std_velocity": 6.85612509107562,
-  "max_subsidence": -19.041218749875856,
-  "max_uplift": 9.754623750586422,
+  "high_quality_points": 102,
+  "mean_displacement": -2.3229877760176714,
+  "mean_velocity": -4.645975552035343,
+  "std_velocity": 6.709980128573821,
+  "max_subsidence": -19.844775692581763,
+  "max_uplift": 9.077932328269172,
   "velocity_percentiles": {
-    "10th": -13.383438966879046,
-    "25th": -8.942742360020098,
-    "50th": -5.6258792352971,
-    "75th": 1.5945503623993758,
-    "90th": 4.533475079497913
+    "10th": -13.072885062318043,
+    "25th": -8.379620220398344,
+    "50th": -5.321660856204229,
+    "75th": 0.3283094453520712,
+    "90th": 4.356202241449447
   },
   "risk_assessment": "MODERATE - Significant deformation observed",
   "critical_points": 0,
-  "warning_points": 20,
+  "warning_points": 21,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -11.5,
-      "status": "Active"
-    },
-    {
-      "name": "Houston TX",
-      "mean_velocity": -10.47,
+      "mean_velocity": -11.82,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -8.791874753285816,
-      "tectonic": 1.0189073670759452,
-      "volcanic": 4.0103079551390195
+      "subsidence": -8.686551480488015,
+      "tectonic": -0.5335584812913029,
+      "volcanic": 4.175042405383736
     },
     "count": {
-      "subsidence": 62,
-      "tectonic": 23,
-      "volcanic": 19
+      "subsidence": 63,
+      "tectonic": 19,
+      "volcanic": 20
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.44948476055113,
-      -95.03777013436107
+      -122.46208229441365,
+      -95.00763138187634
     ],
     "lat_range": [
-      29.556711452306242,
-      45.979883894655885
+      29.514006051687822,
+      45.99915543242275
     ],
     "centroid": [
-      -114.70248242619328,
-      36.19341043136784
+      -114.73162012864599,
+      36.42637553504293
     ]
   },
-  "summary": "Risk: MODERATE, Mean velocity: -4.3 mm/year",
-  "analysis_date": "2026-12-27 08:03:18",
+  "summary": "Risk: MODERATE, Mean velocity: -4.6 mm/year",
+  "analysis_date": "2026-12-27 16:46:07",
   "observation_period_days": 180
 }

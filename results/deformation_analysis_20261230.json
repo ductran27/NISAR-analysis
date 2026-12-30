@@ -1,55 +1,55 @@
 {
   "total_points": 150,
-  "high_quality_points": 114,
-  "mean_displacement": -2.7287205977085316,
-  "mean_velocity": -5.457441195417063,
-  "std_velocity": 6.59227808411493,
-  "max_subsidence": -19.99298306923326,
-  "max_uplift": 9.031167626713955,
+  "high_quality_points": 103,
+  "mean_displacement": -2.1333590946708987,
+  "mean_velocity": -4.266718189341797,
+  "std_velocity": 6.918122457621088,
+  "max_subsidence": -19.913464514078047,
+  "max_uplift": 8.164494323608237,
   "velocity_percentiles": {
-    "10th": -13.201978055111542,
-    "25th": -9.74759602055705,
-    "50th": -6.758637100356898,
-    "75th": -0.7065273605966232,
-    "90th": 3.12064249169473
+    "10th": -12.990764502874995,
+    "25th": -9.788189089202268,
+    "50th": -4.399120518274698,
+    "75th": 1.402690546878159,
+    "90th": 5.635395917286077
   },
   "risk_assessment": "MODERATE - Significant deformation observed",
   "critical_points": 0,
-  "warning_points": 27,
+  "warning_points": 24,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -12.7,
+      "mean_velocity": -10.4,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -9.33080299220661,
-      "tectonic": 0.41547776638870415,
-      "volcanic": 3.137162739556897
+      "subsidence": -9.026676677125218,
+      "tectonic": 0.7435749102522667,
+      "volcanic": 4.084284719036099
     },
     "count": {
-      "subsidence": 74,
-      "tectonic": 21,
-      "volcanic": 19
+      "subsidence": 60,
+      "tectonic": 22,
+      "volcanic": 21
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.47977232109167,
-      -95.00101960921417
+      -122.4879427837823,
+      -95.0795761651442
     ],
     "lat_range": [
-      29.551143058933206,
-      45.91918051876094
+      29.505675048452964,
+      45.983649169924796
     ],
     "centroid": [
-      -114.9556380543559,
-      36.15193135795837
+      -115.36144900309185,
+      36.713684347536784
     ]
   },
-  "summary": "Risk: MODERATE, Mean velocity: -5.5 mm/year",
-  "analysis_date": "2026-12-30 08:54:32",
+  "summary": "Risk: MODERATE, Mean velocity: -4.3 mm/year",
+  "analysis_date": "2026-12-30 17:25:09",
   "observation_period_days": 180
 }

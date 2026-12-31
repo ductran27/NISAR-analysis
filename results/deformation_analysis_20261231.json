@@ -1,55 +1,60 @@
 {
   "total_points": 150,
-  "high_quality_points": 111,
-  "mean_displacement": -2.667990114863763,
-  "mean_velocity": -5.335980229727526,
-  "std_velocity": 6.876605700277687,
-  "max_subsidence": -20.193467010346392,
-  "max_uplift": 8.294851716284668,
+  "high_quality_points": 105,
+  "mean_displacement": -2.976632417163724,
+  "mean_velocity": -5.953264834327448,
+  "std_velocity": 6.7111454591801385,
+  "max_subsidence": -20.53054597327153,
+  "max_uplift": 9.543998318747416,
   "velocity_percentiles": {
-    "10th": -13.856558037415914,
-    "25th": -10.202727611698062,
-    "50th": -5.537844209751949,
-    "75th": 0.34966288142352775,
-    "90th": 4.007248714709746
+    "10th": -15.139824769592895,
+    "25th": -11.632244890078832,
+    "50th": -5.510637309818472,
+    "75th": -1.0989422236043085,
+    "90th": 2.811460483206686
   },
   "risk_assessment": "HIGH - Critical deformation detected",
   "critical_points": 1,
-  "warning_points": 28,
+  "warning_points": 29,
   "active_deformation_zones": [
     {
       "name": "Central Valley CA",
-      "mean_velocity": -13.28,
+      "mean_velocity": -13.84,
+      "status": "Active"
+    },
+    {
+      "name": "Houston TX",
+      "mean_velocity": -10.19,
       "status": "Active"
     }
   ],
   "deformation_by_type": {
     "mean": {
-      "subsidence": -9.86074324724259,
-      "tectonic": -0.08651161018417146,
-      "volcanic": 3.350750433320669
+      "subsidence": -9.967229869274842,
+      "tectonic": -1.1347601754559518,
+      "volcanic": 1.4450255298876054
     },
     "count": {
-      "subsidence": 67,
-      "tectonic": 23,
-      "volcanic": 21
+      "subsidence": 64,
+      "tectonic": 18,
+      "volcanic": 23
     }
   },
   "spatial_extent": {
     "lon_range": [
-      -122.39528842506635,
-      -95.02999663414657
+      -122.49710955283372,
+      -95.00725572999441
     ],
     "lat_range": [
-      29.57228475126706,
-      45.939168940761355
+      29.50047560896409,
+      45.981164530060234
     ],
     "centroid": [
-      -114.45196168018617,
-      36.29497142516812
+      -114.57550092195659,
+      36.555551330642885
     ]
   },
-  "summary": "Risk: HIGH, Mean velocity: -5.3 mm/year, 1 critical points",
-  "analysis_date": "2026-12-31 08:41:21",
+  "summary": "Risk: HIGH, Mean velocity: -6.0 mm/year, 1 critical points",
+  "analysis_date": "2026-12-31 16:50:23",
   "observation_period_days": 180
 }

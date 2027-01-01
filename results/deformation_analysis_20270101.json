@@ -1,0 +1,60 @@
+{
+  "total_points": 150,
+  "high_quality_points": 106,
+  "mean_displacement": -2.5507411015699204,
+  "mean_velocity": -5.101482203139841,
+  "std_velocity": 7.005628008982785,
+  "max_subsidence": -20.2986672115593,
+  "max_uplift": 9.726718194713408,
+  "velocity_percentiles": {
+    "10th": -13.408472867128785,
+    "25th": -9.674270361944359,
+    "50th": -6.1437562802494075,
+    "75th": 0.697092113191927,
+    "90th": 4.015829532994628
+  },
+  "risk_assessment": "HIGH - Critical deformation detected",
+  "critical_points": 1,
+  "warning_points": 25,
+  "active_deformation_zones": [
+    {
+      "name": "Central Valley CA",
+      "mean_velocity": -12.47,
+      "status": "Active"
+    },
+    {
+      "name": "Houston TX",
+      "mean_velocity": -10.91,
+      "status": "Active"
+    }
+  ],
+  "deformation_by_type": {
+    "mean": {
+      "subsidence": -9.68909620538487,
+      "tectonic": -0.13427710926111924,
+      "volcanic": 3.1452821561585216
+    },
+    "count": {
+      "subsidence": 63,
+      "tectonic": 20,
+      "volcanic": 23
+    }
+  },
+  "spatial_extent": {
+    "lon_range": [
+      -122.42727476343796,
+      -95.04340489071903
+    ],
+    "lat_range": [
+      29.505675585633526,
+      45.98543941348652
+    ],
+    "centroid": [
+      -116.02091636830977,
+      36.79475610650616
+    ]
+  },
+  "summary": "Risk: HIGH, Mean velocity: -5.1 mm/year, 1 critical points",
+  "analysis_date": "2027-01-01 09:10:13",
+  "observation_period_days": 180
+}
